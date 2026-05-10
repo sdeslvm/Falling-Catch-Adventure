@@ -1,0 +1,182 @@
+[
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_player.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/player.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_mini_target.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/mini_target.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_btn_continue.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/btn_continue.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_achievement_block_tier1_locked.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/achievement_block_tier1_locked.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_icon_music.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/icon_music.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_gold_coin.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/gold_coin.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_icon_title.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/icon_title.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_achievement_block_tier2_locked.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/achievement_block_tier2_locked.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_btn_back_large.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/btn_back_large.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_player_left.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/player_left.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_btn_menu_game.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/btn_menu_game.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_icon_sound.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/icon_sound.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_progress_bar_background.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/progress_bar_background.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_btn_music_on.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/btn_music_on.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_btn_play.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/btn_play.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_btn_settings.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/btn_settings.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_coin.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/coin.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_trash.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/trash.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_btn_sfx_on.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/btn_sfx_on.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_achievement_block_tier4_locked.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/achievement_block_tier4_locked.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_btn_music_off.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/btn_music_off.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_btn_restart.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/btn_restart.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_icon_score.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/icon_score.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_bg_menu.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/bg_menu.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_bg_game.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/bg_game.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_bg_achievements.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/bg_achievements.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_btn_menu.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/btn_menu.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_bg_win.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/bg_win.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_achievement_block_tier2_unlocked.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/achievement_block_tier2_unlocked.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_bg_gameover.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/bg_gameover.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_achievement_block_tier1_unlocked.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/achievement_block_tier1_unlocked.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_bg_minigame.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/bg_minigame.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_achievement_block_tier4_unlocked.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/achievement_block_tier4_unlocked.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_achievement_block_tier3_unlocked.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/achievement_block_tier3_unlocked.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_icon_lives.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/icon_lives.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_bg_settings.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/bg_settings.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_btn_sfx_off.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/btn_sfx_off.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_achievement_block_tier3_locked.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/achievement_block_tier3_locked.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.catchfalling.app-debug-51:/drawable_btn_achievements.png.flat",
+        "source": "com.example.catchfalling.app-main-53:/drawable/btn_achievements.png"
+    }
+]

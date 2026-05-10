@@ -1,0 +1,167 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.catchfalling"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:4:5-67
+11-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:5:5-79
+12-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:5:22-76
+13
+14    <permission
+14-->[androidx.core:core:1.13.1] /Users/a1/.gradle/caches/transforms-4/f691327e04241afa55767d736fd307b9/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+15        android:name="com.example.catchfalling.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.13.1] /Users/a1/.gradle/caches/transforms-4/f691327e04241afa55767d736fd307b9/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.13.1] /Users/a1/.gradle/caches/transforms-4/f691327e04241afa55767d736fd307b9/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.example.catchfalling.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.13.1] /Users/a1/.gradle/caches/transforms-4/f691327e04241afa55767d736fd307b9/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.13.1] /Users/a1/.gradle/caches/transforms-4/f691327e04241afa55767d736fd307b9/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:7:5-36:19
+21        android:allowBackup="true"
+21-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:8:9-35
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.13.1] /Users/a1/.gradle/caches/transforms-4/f691327e04241afa55767d736fd307b9/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:icon="@mipmap/ic_launcher"
+25-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:9:9-43
+26        android:label="@string/app_name"
+26-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:10:9-41
+27        android:roundIcon="@mipmap/ic_launcher_round"
+27-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:11:9-54
+28        android:supportsRtl="true"
+28-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:12:9-35
+29        android:testOnly="true"
+30        android:theme="@style/Theme.CatchFalling"
+30-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:14:9-50
+31        android:usesCleartextTraffic="true" >
+31-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:13:9-44
+32        <activity
+32-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:15:9-23:20
+33            android:name="com.example.catchfalling.MainActivity"
+33-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:16:13-41
+34            android:exported="true"
+34-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:17:13-36
+35            android:screenOrientation="portrait" >
+35-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:18:13-49
+36            <intent-filter>
+36-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:19:13-22:29
+37                <action android:name="android.intent.action.MAIN" />
+37-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:20:17-69
+37-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:20:25-66
+38
+39                <category android:name="android.intent.category.LAUNCHER" />
+39-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:21:17-77
+39-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:21:27-74
+40            </intent-filter>
+41        </activity>
+42        <activity
+42-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:24:9-28:57
+43            android:name="com.example.catchfalling.GameActivity"
+43-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:25:13-41
+44            android:exported="false"
+44-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:26:13-37
+45            android:screenOrientation="portrait"
+45-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:27:13-49
+46            android:theme="@style/Theme.CatchFalling" />
+46-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:28:13-54
+47        <activity
+47-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:29:9-35:57
+48            android:name="com.example.catchfalling.webview.WebViewActivity"
+48-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:30:13-52
+49            android:configChanges="orientation|screenSize|keyboardHidden"
+49-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:31:13-74
+50            android:exported="false"
+50-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:32:13-37
+51            android:hardwareAccelerated="true"
+51-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:33:13-47
+52            android:screenOrientation="sensor"
+52-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:34:13-47
+53            android:theme="@style/Theme.CatchFalling" />
+53-->/Users/a1/Desktop/veno/catch-falling/app/src/main/AndroidManifest.xml:35:13-54
+54        <activity
+54-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/a1/.gradle/caches/transforms-4/ddcd67597d125f83ff376f51f8cf5d76/transformed/jetified-ui-tooling-release/AndroidManifest.xml:23:9-25:39
+55            android:name="androidx.compose.ui.tooling.PreviewActivity"
+55-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/a1/.gradle/caches/transforms-4/ddcd67597d125f83ff376f51f8cf5d76/transformed/jetified-ui-tooling-release/AndroidManifest.xml:24:13-71
+56            android:exported="true" />
+56-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/a1/.gradle/caches/transforms-4/ddcd67597d125f83ff376f51f8cf5d76/transformed/jetified-ui-tooling-release/AndroidManifest.xml:25:13-36
+57
+58        <provider
+58-->[androidx.emoji2:emoji2:1.3.0] /Users/a1/.gradle/caches/transforms-4/0e1572edd89ec50d3822444991231eb5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+59            android:name="androidx.startup.InitializationProvider"
+59-->[androidx.emoji2:emoji2:1.3.0] /Users/a1/.gradle/caches/transforms-4/0e1572edd89ec50d3822444991231eb5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+60            android:authorities="com.example.catchfalling.androidx-startup"
+60-->[androidx.emoji2:emoji2:1.3.0] /Users/a1/.gradle/caches/transforms-4/0e1572edd89ec50d3822444991231eb5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+61            android:exported="false" >
+61-->[androidx.emoji2:emoji2:1.3.0] /Users/a1/.gradle/caches/transforms-4/0e1572edd89ec50d3822444991231eb5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+62            <meta-data
+62-->[androidx.emoji2:emoji2:1.3.0] /Users/a1/.gradle/caches/transforms-4/0e1572edd89ec50d3822444991231eb5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+63                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+63-->[androidx.emoji2:emoji2:1.3.0] /Users/a1/.gradle/caches/transforms-4/0e1572edd89ec50d3822444991231eb5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+64                android:value="androidx.startup" />
+64-->[androidx.emoji2:emoji2:1.3.0] /Users/a1/.gradle/caches/transforms-4/0e1572edd89ec50d3822444991231eb5/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+65            <meta-data
+65-->[androidx.lifecycle:lifecycle-process:2.8.3] /Users/a1/.gradle/caches/transforms-4/1cb2ce86bbdd74fb864f88a2186c82fb/transformed/jetified-lifecycle-process-2.8.3/AndroidManifest.xml:29:13-31:52
+66                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+66-->[androidx.lifecycle:lifecycle-process:2.8.3] /Users/a1/.gradle/caches/transforms-4/1cb2ce86bbdd74fb864f88a2186c82fb/transformed/jetified-lifecycle-process-2.8.3/AndroidManifest.xml:30:17-78
+67                android:value="androidx.startup" />
+67-->[androidx.lifecycle:lifecycle-process:2.8.3] /Users/a1/.gradle/caches/transforms-4/1cb2ce86bbdd74fb864f88a2186c82fb/transformed/jetified-lifecycle-process-2.8.3/AndroidManifest.xml:31:17-49
+68            <meta-data
+68-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+69-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+70                android:value="androidx.startup" />
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+71        </provider>
+72
+73        <receiver
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+74            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+75            android:directBootAware="false"
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+76            android:enabled="true"
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+77            android:exported="true"
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+78            android:permission="android.permission.DUMP" >
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+79            <intent-filter>
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+80                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+81            </intent-filter>
+82            <intent-filter>
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+83                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+84            </intent-filter>
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+86                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+89                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/a1/.gradle/caches/transforms-4/ed5f271a0172819c76ca47bc12fe664f/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+90            </intent-filter>
+91        </receiver>
+92    </application>
+93
+94</manifest>
